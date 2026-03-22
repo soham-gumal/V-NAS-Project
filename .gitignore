@@ -1,0 +1,13 @@
+# Environments
+venv/
+
+# Security (NEVER UPLOAD THIS)
+.env
+
+# Logs
+logs/
+*.log
+
+# Python Cache
+__pycache__/
+*.pyc
